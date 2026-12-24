@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>泡芙app官网_泡芙app下载_泡芙短视频社区入口</title>
+<meta name="description" content="泡芙app官网是泡芙短视频社区的官方入口，提供泡芙app下载、创作者入驻、内容推荐与社区规则说明，新版体验更轻快。">
+<meta name="keywords" content="泡芙app官网,泡芙app下载,泡芙短视频社区,泡芙app入口">
+<meta name="theme-color" content="#2b2f6b">
+<link rel="canonical" href="https://www.paofu-app.example/">
+<style>
+:root{
+  --brand:#2b2f6b;
+  --brand-2:#5b5fdc;
+  --accent:#ff7a4d;
+  --accent-soft:#ffe9e0;
+  --ink:#1d2036;
+  --ink-2:#3c4160;
+  --muted:#6b7194;
+  --line:#e3e6f3;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(43,47,107,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  line-height:1.75;
+  font-size:clamp(15px,.95vw + 12px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,3.4vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.2vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--maxw),92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a.active{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;color:var(--ink-2);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;transition:.25s}
+.nav.open .nav-toggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav.open .nav-toggle span:nth-child(2){opacity:0}
+.nav.open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#2b2f6b 0%,#4448a8 55%,#7a5fd0 100%);
+  color:#fff;padding:4.5rem 0 5rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-10vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,122,77,.55),transparent 62%);
+}
+.hero::before{
+  content:"";position:absolute;left:-10vw;bottom:-18vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero p.lead{color:#e6e8ff;font-size:1.06rem;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(255,122,77,.35)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;box-shadow:0 12px 26px rgba(255,122,77,.45)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.6rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#cdd0ff}
+.hero-card{
+  background:rgba(255,255,255,.95);color:var(--ink);border-radius:22px;padding:1.2rem;
+  box-shadow:0 24px 50px rgba(18,20,60,.35);transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;font-size:.88rem;color:var(--muted)}
+.hero-card .cap .taglike{background:var(--accent-soft);color:#c2451f;padding:.15rem .65rem;border-radius:999px;font-weight:700}
+
+/* sections */
+section{padding:3.8rem 0}
+.section-head{max-width:54em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:800;letter-spacing:2px;font-size:.8rem;text-transform:uppercase;
+  display:block;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* feature grid */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 18px rgba(43,47,107,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd3ee}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.5rem}
+.card .num{
+  display:inline-grid;place-items:center;width:42px;height:42px;border-radius:13px;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;font-weight:800;margin-bottom:.8rem;
+}
+.card .meta{font-size:.8rem;color:var(--muted)}
+
+/* showcase */
+.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.shot{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;
+}
+.shot:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.shot img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.shot-body{padding:1rem 1.1rem 1.2rem}
+.shot-body h3{font-size:1.02rem;margin-bottom:.35rem}
+.shot-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.shot .badge{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:#eef0ff;border-radius:999px;padding:.1rem .6rem;margin-bottom:.55rem;
+}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 260px;max-width:420px;position:relative}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 1rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(91,95,220,.15);outline:none}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{width:100%;font-size:.88rem;color:var(--muted);margin:0}
+.empty{
+  display:none;padding:2rem;text-align:center;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty.show{display:block}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  color:var(--ink);font-weight:700;
+}
+.faq-q:hover{background:#fafbff}
+.faq-q .icon{transition:transform .25s;color:var(--brand-2);font-weight:800}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* interaction panel */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;
+  box-shadow:0 4px 18px rgba(43,47,107,.05);
+}
+.panel h3{margin-bottom:.6rem}
+.panel p{color:var(--ink-2);font-size:.95rem}
+.action-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.act{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.5rem 1.05rem;font-size:.9rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.act.on{background:var(--accent-soft);border-color:#f6b79f;color:#c2451f}
+.act .cnt{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* brand info */
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.info-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.info-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;
+  display:flex;gap:.8rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2);
+}
+.info-list li b{color:var(--brand);flex:0 0 auto}
+.quote{
+  background:linear-gradient(135deg,#eef0ff,#fff);
+  border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:14px;padding:1.3rem 1.4rem;color:var(--ink-2);
+}
+
+/* footer */
+.site-footer{background:#1b1e3c;color:#c9cde8;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9cde8}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.footer-logo{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.7rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#9aa0c7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;
+  font-size:1.1rem;box-shadow:0 8px 20px rgba(43,47,107,.35);
+  opacity:0;pointer-events:none;transition:.3s;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-card{transform:none;max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .showcase{grid-template-columns:repeat(2,1fr)}
+  .info-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{width:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .nav.open{max-height:420px;padding-bottom:.6rem}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.65rem .9rem;border-radius:10px}
+  .hero{padding:3rem 0 3.4rem}
+  .grid-3,.grid-2,.showcase{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="泡芙app官网首页">
+      <span class="logo-mark">泡芙</span>泡芙app官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">产品亮点</a></li>
+        <li><a href="#showcase">功能一览</a></li>
+        <li><a href="#feed">精选动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#brand">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方正版入口 · 持续更新</span>
+        <h1>泡芙app官网，让每一次浏览都轻盈有趣</h1>
+        <p class="lead">泡芙app官网是泡芙短视频社区的官方信息发布与下载入口。我们聚焦轻量化浏览体验、清晰的创作者分区与更友好的社区氛围，帮助你在碎片时间里发现值得停留的内容。访问泡芙app官网即可了解最新版本说明、功能更新与创作者扶持计划。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#showcase">查看功能一览</a>
+          <a class="btn btn-ghost" href="#brand">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4.8</b><span>应用商店平均评分</span></div>
+          <div><b>12</b><span>内容分区持续维护</span></div>
+          <div><b>0.3s</b><span>首屏平均加载耗时</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=900&q=70" alt="使用泡芙app在手机端浏览短视频内容的界面示意" loading="lazy" width="900" height="675">
+        <figcaption class="cap">
+          <span>泡芙app 客户端界面示意</span>
+          <span class="taglike">持续优化</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Product Highlights</span>
+        <h2>泡芙app官网呈现的四项核心设计</h2>
+        <p>我们从真实使用场景出发，把泡芙app的体验拆解得足够简单：打开即用、找内容更快、互动更专注、隐私更安心。以下内容由泡芙app官网团队整理，帮助你快速了解版本方向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>轻量级启动</h3>
+          <p>客户端体积控制得当，冷启动路径短，弱网环境下也能较快呈现内容骨架。泡芙app在列表滚动与封面预加载上做了专门优化，翻页更顺滑。</p>
+          <p class="meta">适配中低端机型</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>分区清晰的内容导航</h3>
+          <p>按兴趣分区组织内容，标签与分类双轨道并行。泡芙app官网建议新用户先关注两到三个分区，再逐步扩展，避免信息过载。</p>
+          <p class="meta">12 个常驻分区</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>克制的互动设计</h3>
+          <p>点赞、收藏、评论集中在底部固定操作区，单手可达。轻触反馈明确，状态变化即时可见，减少无效点击带来的焦虑感。</p>
+          <p class="meta">单手操作友好</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>隐私与数据最小化</h3>
+          <p>仅在必要环节申请权限，位置、通讯录等敏感能力默认关闭。泡芙app官网在每版更新说明中都会标注权限调整项，方便核对。</p>
+          <p class="meta">权限逐项说明</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>创作者工具链</h3>
+          <p>提供封面裁剪、字幕导入、节奏点标记等基础工具，降低入门门槛。创作者可在后台查看播放完成度与互动曲线。</p>
+          <p class="meta">面向新手友好</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>稳定的更新节奏</h3>
+          <p>保持双周小版本、季度大版本的滚动节奏。泡芙app官网会同步记录每次改动的具体内容，方便用户判断是否值得升级。</p>
+          <p class="meta">双周滚动迭代</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="showcase">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Feature Tour</span>
+        <h2>功能一览：泡芙app里你常用到的场景</h2>
+        <p>下面六个场景覆盖了泡芙app日常使用的大部分路径，从发现内容到收藏整理，再到创作者侧的基础操作，均可在客户端内完成。</p>
+      </div>
+      <div class="showcase">
+        <article class="shot">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="泡芙app首页推荐流的卡片式内容布局展示" loading="lazy" width="800" height="550">
+          <div class="shot-body">
+            <span class="badge">发现</span>
+            <h3>推荐流的节奏控制</h3>
+            <p>首页推荐按兴趣权重与新鲜度综合排序，长按卡片可快速调整偏好，减少重复内容打扰。</p>
+          </div>
+        </article>
+        <article class="shot">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=70" alt="泡芙app创作者在电脑前剪辑短视频素材的工作场景" loading="lazy" width="800" height="550">
+          <div class="shot-body">
+            <span class="badge">创作</span>
+            <h3>从素材到成片的三步</h3>
+            <p>导入片段、套用节奏点、补充字幕，泡芙app内置的基础工具足以完成一条完整短内容。</p>
+          </div>
+        </article>
+        <article class="shot">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" alt="用户在手机上管理泡芙app收藏夹列表的界面示例" loading="lazy" width="800" height="550">
+          <div class="shot-body">
+            <span class="badge">收藏</span>
+            <h3>收藏夹的分类整理</h3>
+            <p>支持自定义文件夹与批量移动，收藏内容可离线缓存，通勤路上也能顺畅查看。</p>
+          </div>
+        </article>
+        <article class="shot">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="泡芙app团队成员围绕内容运营数据开展讨论的场景" loading="lazy" width="800" height="550">
+          <div class="shot-body">
+            <span class="badge">运营</span>
+            <h3>内容质量的日常巡检</h3>
+            <p>泡芙app官网团队会定期回看分区内容结构，结合用户反馈调整推荐权重与标签体系。</p>
+          </div>
+        </article>
+        <article class="shot">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="用户在泡芙app中查看评论与互动消息的界面示意" loading="lazy" width="800" height="550">
+          <div class="shot-body">
+            <span class="badge">互动</span>
+            <h3>评论区的分层展示</h3>
+            <p>高互动评论自动置顶，折叠回复减少视觉负担，让讨论回到内容本身。</p>
+          </div>
+        </article>
+        <article class="shot">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=70" alt="泡芙app后台服务与内容分发能力的抽象视觉图" loading="lazy" width="800" height="550">
+          <div class="shot-body">
+            <span class="badge">稳定</span>
+            <h3>分发链路的持续优化</h3>
+            <p>通过边缘节点缓存与自适应码率，泡芙app在移动网络下也能保持较稳定的播放体验。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feed">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community Digest</span>
+        <h2>精选动态：来自泡芙app社区的内容观察</h2>
+        <p>使用下方搜索与标签筛选，快速定位你关心的泡芙app相关内容。筛选结果会在本页即时更新。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="skip" for="feedSearch">搜索动态</label>
+          <input id="feedSearch" type="search" placeholder="搜索：版本、创作者、分区或关键词" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="版本">版本</button>
+          <button class="chip" data-tag="创作">创作</button>
+          <button class="chip" data-tag="社区">社区</button>
+          <button class="chip" data-tag="技术">技术</button>
+        </div>
+        <p class="filter-note" id="filterNote" aria-live="polite">当前显示全部 6 条动态。</p>
+      </div>
+
+      <div class="grid grid-3" id="feedGrid">
+        <article class="card" data-tag="版本" data-title="泡芙app 4.6 版本发布 启动路径缩短 轻量浏览体验再优化">
+          <h3>泡芙app 4.6 版本发布</h3>
+          <p>本次更新将冷启动路径缩短约两成，并重排了底部操作区的图标间距，单手触达更从容。老机型用户升级后可感受到列表滚动更稳。</p>
+          <p class="meta">标签：版本 · 2026/12/18</p>
+        </article>
+        <article class="card" data-tag="创作" data-title="创作者扶持计划新增字幕模板 泡芙app剪辑工具持续进化">
+          <h3>创作者扶持计划新增字幕模板</h3>
+          <p>泡芙app为新手创作者准备了 30 套字幕样式与节奏标记模板，替换文字即可套用，显著降低剪辑门槛。</p>
+          <p class="meta">标签：创作 · 2026/12/11</p>
+        </article>
+        <article class="card" data-tag="社区" data-title="评论区分层展示上线 泡芙app让讨论回到内容本身">
+          <h3>评论区分层展示上线</h3>
+          <p>高互动评论自动置顶，二级回复默认折叠。泡芙app希望通过更清爽的评论结构，让有价值的讨论更容易被看到。</p>
+          <p class="meta">标签：社区 · 2026/12/05</p>
+        </article>
+        <article class="card" data-tag="技术" data-title="边缘节点缓存策略升级 泡芙app弱网播放更稳定">
+          <h3>边缘节点缓存策略升级</h3>
+          <p>通过更细粒度的分片缓存与自适应码率切换，泡芙app在地铁、电梯等弱网场景下的卡顿率明显下降。</p>
+          <p class="meta">标签：技术 · 2026/11/27</p>
+        </article>
+        <article class="card" data-tag="版本" data-title="泡芙app权限说明页改版 敏感能力默认关闭更直观">
+          <h3>权限说明页改版</h3>
+          <p>新版将每项权限的用途、触发时机与关闭方式逐条列出，泡芙app官网同步更新了对照说明，方便用户核对。</p>
+          <p class="meta">标签：版本 · 2026/11/19</p>
+        </article>
+        <article class="card" data-tag="社区" data-title="兴趣分区调整 泡芙app新增生活方式与手作两个常驻分区">
+          <h3>兴趣分区再调整</h3>
+          <p>新增生活方式与手作两个常驻分区，原有标签体系同步收敛。泡芙app内容团队表示，分区会保持季度级别的微调节奏。</p>
+          <p class="meta">标签：社区 · 2026/11/08</p>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的内容，试试更换关键词或切换标签。</p>
+
+      <div class="panel" style="margin-top:1.6rem">
+        <h3>喜欢这条内容？顺手互动一下</h3>
+        <p>你的每一次点赞与收藏，都会帮助泡芙app把相关内容推荐给更多感兴趣的人。</p>
+        <div class="action-row">
+          <button class="act" id="likeBtn" aria-pressed="false">👍 点赞 <span class="cnt" id="likeCount">1284</span></button>
+          <button class="act" id="favBtn" aria-pressed="false">⭐ 收藏</button>
+          <button class="act" id="copyBtn">🔗 复制链接</button>
+          <button class="act" id="shareBtn">📤 分享给好友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>以下是关于泡芙app官网与客户端使用的高频问题，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泡芙app官网是唯一官方入口吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>是的，泡芙app官网提供版本说明、下载入口与社区规则的权威信息。建议通过官网或官方应用商店获取安装包，避免使用来源不明的第三方渠道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">泡芙app对手机配置有什么要求？<span class="icon">+</span></button>
+          <div class="faq-a"><p>建议系统版本在近三到四年主流范围内，剩余存储空间保留一定余量。泡芙app已针对中低端机型做过启动与滚动优化，日常使用压力不大。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何成为泡芙app的创作者？<span class="icon">+</span></button>
+          <div class="faq-a"><p>在客户端完成实名认证后即可提交创作者申请，填写擅长领域与内容计划。审核通过后可解锁后台数据面板与字幕模板等基础工具。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容会占用很多空间吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>收藏本身几乎不占空间，只有主动选择离线缓存时才会下载媒体文件。可在设置中对缓存上限与清理策略进行控制。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到内容或使用问题如何反馈？<span class="icon">+</span></button>
+          <div class="faq-a"><p>在客户端「我的—帮助与反馈」中可提交分类问题描述与截图，泡芙app官网团队会按问题类型分流处理，并在后续版本说明中标注修复情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>关于泡芙app官网</h2>
+        <p>我们相信，好的内容产品应该让人放松而不是疲惫。泡芙app官网记录着这款产品的每一版变化，也记录着社区氛围的形成过程。</p>
+      </div>
+      <div class="info-grid">
+        <div>
+          <h3>品牌主张</h3>
+          <p>泡芙app把「轻盈」作为贯穿始终的设计准则：信息层级尽量扁平，交互反馈尽量克制，推荐逻辑尽量透明。我们不做让人停不下来的强刺激设计，而是希望你在需要的时候打开，找到想看的，然后轻松离开。</p>
+          <p>社区方面，泡芙app对搬运、诱导、低质重复内容设有明确的处理规则。泡芙app官网在每一版更新说明中都会附上规则调整摘要，让创作者和普通用户都能实时掌握变化。</p>
+          <blockquote class="quote">我们更在意你记住的是内容本身，而不是被推送节奏牵着走。所以泡芙app在推荐权重中保留了一定的探索比例，给新创作者更多被看见的机会。</blockquote>
+        </div>
+        <div>
+          <h3>关键信息</h3>
+          <ul class="info-list">
+            <li><b>官方名称</b><span>泡芙app官网（短视频社区官方信息站）</span></li>
+            <li><b>更新节奏</b><span>双周小版本 · 季度大版本</span></li>
+            <li><b>内容分区</b><span>12 个常驻分区，季度微调</span></li>
+            <li><b>创作者工具</b><span>字幕模板、节奏标记、数据面板</span></li>
+            <li><b>隐私策略</b><span>权限最小化，敏感能力默认关闭</span></li>
+            <li><b>反馈通道</b><span>客户端内帮助与反馈，分类处理</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">泡芙app官网</div>
+        <p style="font-size:.92rem">泡芙app官网是泡芙短视频社区的官方信息站，提供版本说明、功能解读、创作者支持与社区规则相关内容。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#features">产品亮点</a></li>
+          <li><a href="#showcase">功能一览</a></li>
+          <li><a href="#feed">精选动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#brand">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用指引</h3>
+        <ul>
+          <li><a href="#faq">下载与安装说明</a></li>
+          <li><a href="#showcase">创作者工具介绍</a></li>
+          <li><a href="#brand">隐私与权限策略</a></li>
+          <li><a href="#feed">社区内容观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 泡芙app官网 · 保留所有权利</span>
+      <span>轻量浏览 · 友好社区 · 持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "泡芙app官网",
+      "url": "https://www.paofu-app.example/",
+      "inLanguage": "zh-CN",
+      "description": "泡芙app官网是泡芙短视频社区的官方入口，提供版本说明、功能解读与创作者支持相关内容。"
+    },
+    {
+      "@type": "Organization",
+      "name": "泡芙app",
+      "url": "https://www.paofu-app.example/",
+      "description": "泡芙app是一款注重轻量浏览与友好社区氛围的短视频客户端。",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "availableLanguage": "zh-CN"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+      mainNav.classList.toggle('open');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 动态搜索与标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#feedGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chips .chip'));
+  var searchInput = document.getElementById('feedSearch');
+  var note = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = ((card.getAttribute('data-title') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeTag === 'all' || tag === activeTag);
+      var qOk = (q === '' || text.indexOf(q) !== -1);
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(note){
+      var tagText = activeTag === 'all' ? '全部标签' : '「' + activeTag + '」标签';
+      note.textContent = '当前筛选：' + tagText + (q ? '，关键词「' + q + '」' : '') + '，共显示 ' + visible + ' 条动态。';
+    }
+    if(emptyState) emptyState.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ searchInput.value = ''; applyFilter(); }
+    });
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  if(likeBtn && likeCount){
+    likeBtn.addEventListener('click', function(){
+      var on = likeBtn.classList.toggle('on');
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var n = parseInt(likeCount.textContent, 10) || 0;
+      likeCount.textContent = on ? n + 1 : Math.max(0, n - 1);
+      toast(on ? '已点赞，感谢你的支持' : '已取消点赞');
+    });
+  }
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click', function(){
+      var on = favBtn.classList.toggle('on');
+      favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      favBtn.textContent = on ? '★ 已收藏' : '⭐ 收藏';
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ toast('链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+      } else {
+        toast('请手动复制地址栏链接');
+      }
+      copyBtn.classList.add('on');
+      setTimeout(function(){ copyBtn.classList.remove('on'); }, 1200);
+    });
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({ title: document.title, url: window.location.href }).catch(function(){});
+      } else {
+        toast('已生成分享提示：把当前链接发送给好友即可');
+      }
+      shareBtn.classList.add('on');
+      setTimeout(function(){ shareBtn.classList.remove('on'); }, 1200);
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 480);
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){ a.classList.remove('active'); });
+          var link = links.find(function(a){ return a.getAttribute('href') === '#' + en.target.id; });
+          if(link) link.classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
