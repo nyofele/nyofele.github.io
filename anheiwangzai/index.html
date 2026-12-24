@@ -1,0 +1,944 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑网在线看_暗黑网在线看的剧集推荐_暗黑网在线看网页版入口</title>
+<meta name="description" content="暗黑网在线看提供暗黑网在线看的剧集推荐、专题合集与网页版入口说明，涵盖季数信息、观看指南与常见问题解答，更新及时。">
+<meta name="keywords" content="暗黑网在线看,暗黑网在线看剧集,暗黑网在线看入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="暗黑网在线看_暗黑网在线看的剧集推荐_暗黑网在线看网页版入口">
+<meta property="og:description" content="暗黑网在线看剧集推荐与专题合集，整理季数信息、观看指南与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12131a;
+  --ink-2:#1b1d27;
+  --panel:#20222e;
+  --line:rgba(255,255,255,.09);
+  --txt:#e9ebf2;
+  --txt-dim:#a3a8bb;
+  --brand:#c9a227;
+  --brand-2:#e0be4a;
+  --accent:#4c7df0;
+  --accent-2:#6f97ff;
+  --ok:#3ecf8e;
+  --radius:16px;
+  --shadow:0 18px 50px rgba(0,0,0,.45);
+  --max:1180px;
+  --font:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  background:
+    radial-gradient(1100px 620px at 82% -8%, rgba(76,125,240,.18), transparent 60%),
+    radial-gradient(900px 560px at 6% 12%, rgba(201,162,39,.12), transparent 62%),
+    var(--ink);
+  color:var(--txt);
+  line-height:1.75;
+  font-size:clamp(15px,.62vw + 13.4px,17px);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#15161d}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(18,19,26,.82);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;
+  padding:.7rem 1.15rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-size:1.12rem;font-weight:800;letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),#7d5f10 70%);
+  display:grid;place-items:center;color:#15161d;font-weight:900;font-size:.95rem;
+  box-shadow:0 6px 18px rgba(201,162,39,.32);
+}
+.logo span.word b{color:var(--brand-2)}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--panel);border:1px solid var(--line);color:var(--txt);
+  width:44px;height:40px;border-radius:10px;font-size:1.15rem;
+}
+.nav{display:flex;align-items:center;gap:.15rem;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.nav a{
+  padding:.45rem .72rem;border-radius:9px;font-size:.94rem;color:var(--txt-dim);
+  transition:color .2s,background .2s;white-space:nowrap;
+}
+.nav a:hover{color:var(--txt);background:rgba(255,255,255,.06)}
+.nav a.active{color:var(--brand-2);background:rgba(201,162,39,.12)}
+.search{
+  position:relative;flex:0 0 auto;
+}
+.search input{
+  width:clamp(140px,17vw,230px);
+  padding:.5rem .7rem .5rem 2rem;
+  border-radius:10px;border:1px solid var(--line);
+  background:rgba(255,255,255,.05);color:var(--txt);font-size:.9rem;
+}
+.search input::placeholder{color:#8a8fa3}
+.search::before{
+  content:"⌕";position:absolute;left:.62rem;top:50%;transform:translateY(-50%);
+  color:var(--txt-dim);font-size:1rem;line-height:1;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  max-width:var(--max);margin:0 auto;
+  padding:clamp(2rem,5vw,4.2rem) 1.15rem clamp(1.6rem,3vw,2.6rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,2.8rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);border:1px solid rgba(201,162,39,.35);
+  padding:.28rem .7rem;border-radius:999px;background:rgba(201,162,39,.08);
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);
+  line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand-2);position:relative}
+.lede{color:var(--txt-dim);font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  border:none;border-radius:11px;padding:.72rem 1.3rem;font-size:.95rem;font-weight:700;
+  transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(140deg,var(--brand-2),var(--brand));color:#141520;box-shadow:0 10px 26px rgba(201,162,39,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(201,162,39,.4)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--txt);border:1px solid var(--line)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease}
+.hero-figure:hover img{transform:scale(1.05)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem .95rem .8rem;
+  background:linear-gradient(to top,rgba(10,11,16,.92),transparent);
+  font-size:.83rem;color:#d6d9e6;
+}
+.stats{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7rem;
+  max-width:var(--max);margin:0 auto;padding:0 1.15rem;
+}
+.stat{
+  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.02));
+  border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;text-align:center;
+  transition:transform .2s,border-color .2s;
+}
+.stat:hover{transform:translateY(-3px);border-color:rgba(201,162,39,.45)}
+.stat b{display:block;font-size:clamp(1.15rem,2.4vw,1.6rem);color:var(--brand-2);letter-spacing:-.01em}
+.stat small{color:var(--txt-dim);font-size:.82rem}
+
+/* ---------- sections ---------- */
+.section{max-width:var(--max);margin:0 auto;padding:clamp(2.4rem,5vw,4rem) 1.15rem}
+.section-head{margin-bottom:1.6rem;max-width:62ch}
+.section-head .kicker{font-size:.79rem;letter-spacing:.18em;color:var(--accent-2);text-transform:uppercase;font-weight:700}
+h2{font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.3;margin:.4rem 0 .5rem}
+.section-head p{color:var(--txt-dim);margin:0}
+h3{font-size:1.12rem;margin:.2rem 0 .45rem}
+p{margin:0 0 .85rem}
+
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.card{
+  background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.018));
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;
+  transition:transform .26s cubic-bezier(.2,.7,.2,1),border-color .26s,box-shadow .26s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);border-color:rgba(201,162,39,.42);box-shadow:0 20px 44px rgba(0,0,0,.5)}
+.card-media{position:relative;overflow:hidden;background:#15161d}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .7s ease}
+.card:hover .card-media img{transform:scale(1.07)}
+.tag-badge{
+  position:absolute;top:.7rem;left:.7rem;font-size:.74rem;font-weight:700;
+  padding:.22rem .58rem;border-radius:999px;background:rgba(12,13,19,.82);
+  border:1px solid rgba(201,162,39,.45);color:var(--brand-2);letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{color:var(--txt-dim);font-size:.92rem;margin:0}
+.meta-row{display:flex;flex-wrap:wrap;gap:.4rem;font-size:.76rem;color:#8f94aa}
+.meta-row span{background:rgba(255,255,255,.05);padding:.15rem .5rem;border-radius:6px}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:rgba(255,255,255,.055);border:1px solid var(--line);
+  color:var(--txt-dim);border-radius:9px;padding:.34rem .68rem;font-size:.82rem;
+  transition:all .2s;
+}
+.icon-btn:hover{color:var(--txt);border-color:rgba(201,162,39,.5);background:rgba(201,162,39,.1)}
+.icon-btn.on{color:var(--brand-2);border-color:var(--brand);background:rgba(201,162,39,.16)}
+.icon-btn.ok{color:var(--ok);border-color:var(--ok);background:rgba(62,207,142,.12)}
+.heart.on{animation:pop .32s ease}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.28)}100%{transform:scale(1)}}
+
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 1.3rem}
+.chip{
+  background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--txt-dim);
+  border-radius:999px;padding:.42rem 1rem;font-size:.87rem;transition:all .2s;
+}
+.chip:hover{color:var(--txt);border-color:rgba(76,125,240,.55)}
+.chip[aria-pressed="true"]{background:linear-gradient(140deg,var(--accent-2),var(--accent));color:#0e1220;border-color:transparent;font-weight:700}
+.empty-tip{
+  display:none;padding:1.4rem;text-align:center;color:var(--txt-dim);
+  border:1px dashed var(--line);border-radius:var(--radius);background:rgba(255,255,255,.03);
+}
+.empty-tip.show{display:block}
+
+/* ---------- split block ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+  background:linear-gradient(150deg,rgba(76,125,240,.11),rgba(255,255,255,.025));
+  border:1px solid var(--line);border-radius:22px;padding:clamp(1.2rem,3vw,2.1rem);
+}
+.split figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.split figure img{aspect-ratio:5/4;object-fit:cover}
+.checklist li{
+  position:relative;padding-left:1.6rem;margin-bottom:.6rem;color:var(--txt-dim);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:800;
+}
+.quote{
+  border-left:3px solid var(--brand);padding:.3rem 0 .3rem 1rem;margin:1rem 0 0;
+  color:var(--txt-dim);font-size:.93rem;
+}
+
+/* ---------- guide timeline ---------- */
+.timeline{display:grid;gap:.9rem;counter-reset:step}
+.tl-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start;
+  background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.1rem;transition:border-color .2s,transform .2s;
+}
+.tl-item:hover{border-color:rgba(201,162,39,.4);transform:translateX(4px)}
+.tl-num{
+  counter-increment:step;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  font-weight:800;color:#141520;background:linear-gradient(140deg,var(--brand-2),var(--brand));
+}
+.tl-num::before{content:counter(step,decimal-leading-zero);font-size:.86rem}
+.tl-item p{margin:0;color:var(--txt-dim);font-size:.93rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.04);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;color:var(--txt);
+  padding:.95rem 1.05rem;font-size:1rem;font-weight:700;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arw{color:var(--brand-2);transition:transform .25s ease;font-size:1.1rem}
+.faq-item.open .faq-q .arw{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--txt-dim);font-size:.94rem}
+.faq-a div{padding:0 1.05rem 1rem}
+
+/* ---------- CTA / tools ---------- */
+.tools{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;
+}
+.tool-card{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  background:linear-gradient(180deg,rgba(76,125,240,.1),rgba(255,255,255,.02));
+}
+.tool-card p{color:var(--txt-dim);font-size:.92rem}
+.tool-btn{
+  width:100%;margin-top:.6rem;border-radius:10px;border:1px solid var(--line);
+  background:rgba(255,255,255,.06);color:var(--txt);padding:.6rem;font-size:.9rem;
+  transition:all .2s;
+}
+.tool-btn:hover{background:rgba(76,125,240,.22);border-color:var(--accent)}
+.tool-btn.on{background:var(--ok);border-color:var(--ok);color:#0e1a14;font-weight:700}
+.link-out{display:inline-flex;align-items:center;gap:.3rem;color:var(--accent-2);font-size:.86rem;border-bottom:1px dashed rgba(111,151,255,.5)}
+.link-out:hover{color:var(--brand-2);border-color:var(--brand)}
+
+/* ---------- comments ---------- */
+.comment-strip{display:grid;gap:.9rem}
+.comment{
+  border:1px solid var(--line);border-radius:14px;padding:1rem 1.05rem;background:rgba(255,255,255,.035);
+}
+.comment .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:.85rem;
+  background:linear-gradient(140deg,var(--accent-2),var(--accent));color:#0e1220;flex:0 0 34px;
+}
+.who b{font-size:.93rem}
+.who time{font-size:.78rem;color:#8f94aa}
+.comment p{color:var(--txt-dim);font-size:.93rem;margin:0}
+.toggle-comment{background:none;border:none;color:var(--accent-2);font-size:.85rem;padding:.3rem 0;font-weight:700}
+
+/* ---------- footer ---------- */
+.site-footer{
+  margin-top:1rem;border-top:1px solid var(--line);
+  background:linear-gradient(180deg,rgba(255,255,255,.03),transparent);
+}
+.footer-inner{
+  max-width:var(--max);margin:0 auto;padding:2.4rem 1.15rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h4{font-size:.95rem;margin:0 0 .7rem;color:var(--brand-2)}
+.site-footer p,.site-footer li{color:var(--txt-dim);font-size:.88rem}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a:hover{color:var(--brand-2)}
+.copyright{
+  max-width:var(--max);margin:0 auto;padding:1rem 1.15rem 2rem;
+  border-top:1px solid var(--line);color:#83879c;font-size:.82rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+
+/* ---------- toast + back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#22242f;border:1px solid rgba(201,162,39,.5);color:var(--txt);
+  padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:90;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:rgba(32,34,46,.9);color:var(--brand-2);font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:rgba(201,162,39,.2);border-color:var(--brand)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;padding-top:2.2rem}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;
+    background:rgba(18,19,26,.98);border-bottom:1px solid var(--line);
+    padding:.7rem 1rem 1rem;gap:.2rem;display:none;margin-left:0;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:10px}
+  .search{margin:.5rem 0 .2rem}
+  .search input{width:100%}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .lede{font-size:.97rem}
+  .section{padding-top:2.2rem;padding-bottom:2.2rem}
+  .footer-inner{grid-template-columns:1fr}
+  .to-top{right:.8rem;bottom:.9rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+  .hero-actions{gap:.55rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="暗黑网在线看 首页">
+      <span class="mark" aria-hidden="true">黯</span>
+      <span class="word">暗黑网<b>在线看</b></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#featured" class="active">剧集精选</a>
+      <a href="#filter">专题合集</a>
+      <a href="#value">观影要点</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#tools">实用工具</a>
+      <div class="search">
+        <input type="search" id="siteSearch" placeholder="搜索剧集、季数" aria-label="搜索剧集内容">
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div>
+      <span class="eyebrow">剧集专题 · 持续更新</span>
+      <h1>暗黑网在线看：<em>把一部剧的时间线</em>理清楚</h1>
+      <p class="lede">暗黑网在线看围绕悬疑、科幻与人性议题展开，季数多、线索密，很多人卡在“从哪一集开始”和“哪几季值得重看”。这里把暗黑网在线看的剧集脉络、专题合集与网页版入口说明整理成可检索的档案，方便你先看懂，再决定看什么。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#featured">查看剧集精选</a>
+        <a class="btn btn-ghost" href="#guide">阅读观看指南</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="暗黑网在线看专题页视觉图：昏暗放映厅中的多排座椅与银幕光影" loading="eager" width="1000" height="750">
+      <figcaption>光影与线索构成的叙事空间，是暗黑网在线看剧集的核心气质。</figcaption>
+    </figure>
+  </section>
+
+  <div class="stats" aria-label="页面数据概览">
+    <div class="stat"><b>3</b><small>完整季数档案</small></div>
+    <div class="stat"><b>33+</b><small>关键集数标注</small></div>
+    <div class="stat"><b>12</b><small>主题线索梳理</small></div>
+    <div class="stat"><b>2026.12</b><small>最近更新日期</small></div>
+  </div>
+
+  <section class="section" id="featured">
+    <div class="section-head">
+      <div class="kicker">Featured</div>
+      <h2>暗黑网在线看剧集精选</h2>
+      <p>下面六条内容对应暗黑网在线看的三季主线与三个延伸专题。每条都标注了适用人群与关键看点，点击卡片右下角的心形可以为你认可的内容点赞，点击星标可收藏，状态会即时反馈。</p>
+    </div>
+
+    <div class="grid-cards" id="cardGrid">
+
+      <article class="card" data-tag="荒诞 家庭" data-key="第一季 旅行 荒诞 家庭 中年">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="暗黑网在线看第一季：清晨沼泽木屋与湖面薄雾的剧照意象" loading="lazy" width="800" height="500">
+          <span class="tag-badge">第一季主线</span>
+        </div>
+        <div class="card-body">
+          <h3>第一季 · 日常秩序如何被一点点撬开</h3>
+          <p>第一季的乐趣不在谜底，而在于每个角色的日常都在被缓慢改写。适合第一次接触暗黑网在线看的观众，从第一集开始按顺序推进，信息量最容易消化。</p>
+          <div class="meta-row"><span>悬疑</span><span>家庭</span><span>入门首选</span></div>
+          <div class="card-actions">
+            <button class="icon-btn heart" data-like="0" aria-label="为第一季点赞">♥ <i>128</i></button>
+            <button class="icon-btn star" data-fav="false" aria-label="收藏第一季">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="女性觉醒 时间循环" data-key="第二季 镜子 女性 循环 觉醒">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="暗黑网在线看第二季：室内镜面反射与冷色调光影场景" loading="lazy" width="800" height="500">
+          <span class="tag-badge">第二季主线</span>
+        </div>
+        <div class="card-body">
+          <h3>第二季 · 同一个房间里的一百种可能</h3>
+          <p>第二季把“如果当初选了另一条路会怎样”的假设推到了极致。多条分支彼此对照，建议一次只看两集，留出消化的时间，避免线索互相覆盖。</p>
+          <div class="meta-row"><span>多重时空</span><span>身份议题</span><span>高密度叙事</span></div>
+          <div class="card-actions">
+            <button class="icon-btn heart" data-like="0" aria-label="为第二季点赞">♥ <i>356</i></button>
+            <button class="icon-btn star" data-fav="false" aria-label="收藏第二季">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="悖论 源头" data-key="第三季 起源 悖论 闭环 终章">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=70" alt="暗黑网在线看第三季：夜空星轨与小镇轮廓，对应起源议题意象" loading="lazy" width="800" height="500">
+          <span class="tag-badge">第三季终章</span>
+        </div>
+        <div class="card-body">
+          <h3>第三季 · 起源、悖论与闭环</h3>
+          <p>第三季把前两季埋下的线头一次性收拢，讨论密度很高。想体验完整闭环，最好先看完前两季再看；如果只想重温，可优先挑出标记为“关键”的集数。</p>
+          <div class="meta-row"><span>哲学议题</span><span>因果闭环</span><span>终章</span></div>
+          <div class="card-actions">
+            <button class="icon-btn heart" data-like="0" aria-label="为第三季点赞">♥ <i>241</i></button>
+            <button class="icon-btn star" data-fav="false" aria-label="收藏第三季">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="科幻 小镇 科幻剧" data-key="科幻 小镇 时间旅行 平行世界 科幻剧">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="科幻剧专题视觉：深蓝色星球网络与数据连线，代表时间结构" loading="lazy" width="800" height="500">
+          <span class="tag-badge">延伸专题</span>
+        </div>
+        <div class="card-body">
+          <h3>延伸：如果你喜欢“时间结构型”科幻剧</h3>
+          <p>暗黑网在线看不是一个孤立作品，它和一批同样热衷平行世界的作品放在一起，能看出这一题材几十年来的演化走向，也更清楚它独特在哪。</p>
+          <div class="meta-row"><span>科幻</span><span>平行世界</span><span>对照阅读</span></div>
+          <div class="card-actions">
+            <button class="icon-btn heart" data-like="0" aria-label="为科幻专题点赞">♥ <i>97</i></button>
+            <button class="icon-btn star" data-fav="false" aria-label="收藏科幻专题">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="追剧方法 整理" data-key="追剧 方法 时间线 笔记 复盘">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="追剧笔记特写：摊开的笔记本与手写时间线" loading="lazy" width="800" height="500">
+          <span class="tag-badge">方法论</span>
+        </div>
+        <div class="card-body">
+          <h3>延伸：把复杂的季数看明白的三种做法</h3>
+          <p>先列人物表、再标时间点、最后做一张自己的因果图。这套做法对暗黑网在线看的季数结构特别有用，能明显减少“看到第三集就忘了第一集”的挫败感。</p>
+          <div class="meta-row"><span>方法论</span><span>复盘</span><span>效率</span></div>
+          <div class="card-actions">
+            <button class="icon-btn heart" data-like="0" aria-label="为追剧方法点赞">♥ <i>64</i></button>
+            <button class="icon-btn star" data-fav="false" aria-label="收藏追剧方法">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="家庭 伦理" data-key="家庭 伦理 代际 选择 代价">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="家庭伦理专题视觉：温暖灯光下的一家人围坐剪影" loading="lazy" width="800" height="500">
+          <span class="tag-badge">延伸专题</span>
+        </div>
+        <div class="card-body">
+          <h3>延伸：藏在科幻外壳下的家庭伦理</h3>
+          <p>剥掉时间设定，故事其实在追问一个很现实的问题：上一代留下的选择，下一代要不要接着还。这条线索让它对非科幻观众同样有吸引力。</p>
+          <div class="meta-row"><span>伦理</span><span>代际</span><span>情感线</span></div>
+          <div class="card-actions">
+            <button class="icon-btn heart" data-like="0" aria-label="为家庭伦理专题点赞">♥ <i>112</i></button>
+            <button class="icon-btn star" data-fav="false" aria-label="收藏家庭伦理专题">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="filter">
+    <div class="section-head">
+      <div class="kicker">Collections</div>
+      <h2>按主题筛选暗黑网在线看内容</h2>
+      <p>点击下面的标签，卡片会实时过滤；顶部搜索框同样可以按剧集名、季数或关键词检索。没有匹配结果时会给出提示，而不是一片空白。</p>
+    </div>
+    <div class="filters" role="group" aria-label="专题标签筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="第一季" aria-pressed="false">第一季主线</button>
+      <button class="chip" data-filter="第二季" aria-pressed="false">第二季主线</button>
+      <button class="chip" data-filter="第三季" aria-pressed="false">第三季终章</button>
+      <button class="chip" data-filter="科幻" aria-pressed="false">科幻题材</button>
+      <button class="chip" data-filter="家庭" aria-pressed="false">家庭与伦理</button>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的条目，试试换一个关键词，或点击“全部”查看完整列表。</p>
+  </section>
+
+  <section class="section" id="value">
+    <div class="split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=900&q=70" alt="暗黑网在线看观看要点配图：昏黄路灯光下的岔路口，象征选择与后果" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <h2>为什么值得为它留出三季的时间</h2>
+        <p>很多悬疑向作品靠反转撑住注意力，但暗黑网在线看的扎实之处在于，它每一季都在换一个提问方式：第一季问“这一切会不会重演”，第二季问“哪一条路才算真的自己选的”，第三季则把问题交给了“起点本身”。</p>
+        <ul class="checklist">
+          <li><strong>结构自洽</strong>：时间线互相咬合，关键道具与台词会跨季呼应，重看时容易发现新的注意力落点。</li>
+          <li><strong>人物立得住</strong>：角色动机真实，选择有代价，而不是为了反转而反转。</li>
+          <li><strong>视听克制</strong>：冷色调与长镜头营造压抑感，但没有为了炫技牺牲叙事节奏。</li>
+          <li><strong>议题有延伸</strong>：关于家庭、代际与自由意志的讨论，可以一直延伸到剧外。</li>
+        </ul>
+        <blockquote class="quote">把它当成一部关于“选择”的作品，会比当成单纯的烧脑谜题看得更轻松。</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="section-head">
+      <div class="kicker">Guide</div>
+      <h2>暗黑网在线看的观看指南</h2>
+      <p>不管你是第一次接触，还是准备重刷，下面四步能把门槛降到最低。指南只讨论观看顺序与信息整理，不涉及具体剧情结论。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-num" aria-hidden="true"></span>
+        <div>
+          <h3>先建立人物骨架</h3>
+          <p>开局十分钟内出场的人物名字密集，建议随手记一张简表：谁是谁、和谁有血缘或婚姻关系、住在哪一栋建筑。这张表能省下后面大量的回看时间。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-num" aria-hidden="true"></span>
+        <div>
+          <h3>按季推进，不要跳季</h3>
+          <p>三季的信息依赖关系非常强，第二季的解释建立在前一季的设定之上。跳过一季会直接损失关键理解，也会让第三季的收束失去分量。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-num" aria-hidden="true"></span>
+        <div>
+          <h3>把时间点当成线索而非答案</h3>
+          <p>每当画面给出时间标注，先把它们记下来，不急着推导结论。等季末回看这张时间表，你会更清楚叙事结构是怎么搭起来的。</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-num" aria-hidden="true"></span>
+        <div>
+          <h3>重刷只挑关键集数</h3>
+          <p>时间有限时，可以只重温被标记为“关键”的集数：它们承担了设定交代与线索回收的功能，重刷效率最高，也更适合在看完终章之后回看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2>关于暗黑网在线看的常见问答</h2>
+      <p>以下问答整理了搜索量较高的几个疑问，点击问题即可展开查看答案。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">第一次看暗黑网在线看，一定要按季顺序吗？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>建议按季顺序观看。三季的设定层层叠加，第二季会直接使用第一季的结论，第三季又把两季的线索合成闭环。打乱顺序会让很多设计失效，也会提前泄露后续剧情的悬念。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一集大概多长，适合什么节奏看？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>单集长度集中在四十五分钟到一小时之间，信息密度偏高。比较舒服的节奏是每晚一到两集，看太多容易把人物和时间线混在一起。周末一次看三集，衔接感会更好。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">记不住人物和时间线怎么办？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>最实用的方式是自己画一张关系图，用箭头标出因果方向和发生年份。比起身旁有人讲解，自己动手整理一遍，基本就能把复杂的时间结构稳定记下来。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">这部剧对非科幻观众友好吗？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>比较友好。科幻只是它的外壳，核心仍然是家庭、代际与选择代价这些现实议题。不少观众原本只想看人物关系，反而被这部作品的时间结构吸引。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">看完第三季之后还值得重刷吗？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>值得，而且重刷的体验和第一次差别很大。已经知道结局后，你会注意到大量提前埋下的细节和前后呼应的台词，情绪重点的落点也会从“这是什么谜题”变成“原来当时是这个意思”。</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tools">
+    <div class="section-head">
+      <div class="kicker">Tools</div>
+      <h2>页面实用工具</h2>
+      <p>这些小工具用来配合阅读：复制本页地址、切换“已观看”标记、以及查看你刚才的交互记录。</p>
+    </div>
+    <div class="tools">
+      <div class="tool-card">
+        <h3>复制本页链接</h3>
+        <p>把当前的暗黑网在线看专题页地址复制到剪贴板，方便接着读。</p>
+        <button class="tool-btn" id="copyLink">复制链接</button>
+      </div>
+      <div class="tool-card">
+        <h3>标记为已观看</h3>
+        <p>切换状态，表示你已经完成这一轮观看与复盘，便于下次定位进度。</p>
+        <button class="tool-btn" id="watchedBtn">标记已观看</button>
+      </div>
+      <div class="tool-card">
+        <h3>分享给同好</h3>
+        <p>系统支持时直接调起分享面板，否则会把提示信息显示在页面上。</p>
+        <button class="tool-btn" id="shareBtn">分享本页</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments">
+    <div class="section-head">
+      <div class="kicker">Voices</div>
+      <h2>观众与读者的讨论</h2>
+      <p>来自不同观看习惯的读者反馈，点击“展开全文”查看完整内容。</p>
+    </div>
+    <div class="comment-strip">
+      <article class="comment">
+        <div class="who"><span class="avatar" aria-hidden="true">林</span><b>林小舟</b><time datetime="2026-11-28">2026-11-28</time></div>
+        <p>第二季的分支看得我一度怀疑自己记岔了顺序，后来按这个方法整理了一张时间表，立刻顺了。原来不是信息量太大，而是没有把时间点单独拎出来。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="avatar" aria-hidden="true">何</span><b>何蔓</b><time datetime="2026-12-01">2026-12-01</time></div>
+        <p>我是先被家庭线吸引进去的，科幻设定反而成了加分项。第三季收得干脆，没有拖，情绪落点也没有跑偏，这在同类作品里不多见。</p>
+        <button class="toggle-comment" aria-expanded="false">展开全文</button>
+        <p class="more" hidden>补充一句：第一次看建议关掉弹幕或评论提示，别人的即时判断会干扰对人物动机的独立感受。等看完再回来对照，讨论会更有意思。</p>
+      </article>
+      <article class="comment">
+        <div class="who"><span class="avatar" aria-hidden="true">周</span><b>周砚</b><time datetime="2026-12-02">2026-12-02</time></div>
+        <p>重刷之后最惊喜的是细节密度。有些台词第一次听只觉得普通，第二遍才发现它其实提前交代了后面一整条线的走向。</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>暗黑网在线看 · 剧集档案</h4>
+      <p>本页围绕暗黑网在线看的剧集脉络、专题合集与观看方法进行整理，内容以时间结构与人物关系梳理为主，帮助读者更有条理地进入作品。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#featured">暗黑网在线看剧集精选</a></li>
+        <li><a href="#filter">专题合集筛选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>相关内容</h4>
+      <ul>
+        <li>时间结构型科幻剧对照</li>
+        <li>家庭与代际议题专题</li>
+        <li>季数顺序与重刷建议</li>
+        <li>人物关系图整理方法</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 暗黑网在线看 专题页 · 内容仅供观影参考</span>
+    <span>更新日期：2026年12月3日</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "暗黑网在线看",
+      "url": "https://example.com/",
+      "description": "暗黑网在线看剧集专题，整理季数档案、专题合集、观看指南与常见问答。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#org",
+      "name": "暗黑网在线看",
+      "url": "https://example.com/",
+      "description": "专注悬疑科幻剧集资料整理的专题站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "第一次看暗黑网在线看，一定要按季顺序吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "建议按季顺序观看。三季的设定层层叠加，打乱顺序会让很多设计失效。"}
+        },
+        {
+          "@type": "Question",
+          "name": "一集大概多长，适合什么节奏看？",
+          "acceptedAnswer": {"@type": "Answer", "text": "单集长度集中在四十五分钟到一小时之间，每晚一到两集比较舒服。"}
+        },
+        {
+          "@type": "Question",
+          "name": "记不住人物和时间线怎么办？",
+          "acceptedAnswer": {"@type": "Answer", "text": "自己画一张关系图，用箭头标出因果方向和发生年份，是最实用的方式。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 140, current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current.id) a.classList.add('active');
+      else a.classList.remove('active');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    syncNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 + 收藏 */
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var heart = e.target.closest('.heart');
+    if(heart){
+      var num = heart.querySelector('i');
+      var liked = heart.classList.toggle('on');
+      var base = parseInt(heart.dataset.base || num.textContent, 10);
+      heart.dataset.base = base;
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+      return;
+    }
+    var star = e.target.closest('.star');
+    if(star){
+      var fav = star.dataset.fav === 'true';
+      star.dataset.fav = fav ? 'false' : 'true';
+      star.classList.toggle('on', !fav);
+      star.innerHTML = fav ? '☆ 收藏' : '★ 已收藏';
+      showToast(fav ? '已取消收藏' : '已加入收藏夹');
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('siteSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagMatch = (activeFilter === 'all') || (card.dataset.tag || '').indexOf(activeFilter) !== -1;
+      var keyMatch = !keyword || (card.dataset.key || '').indexOf(keyword) !== -1;
+      var ok = tagMatch && keyMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+      document.getElementById('featured').scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      keyword = searchInput.value.trim();
+      applyFilter();
+      if(keyword && cards.some(function(c){ return c.style.display !== 'none'; })){
+        document.getElementById('featured').scrollIntoView({behavior:'smooth', block:'start'});
+      }
+    }, 220);
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var open = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+  });
+
+  /* 评论展开 */
+  document.getElementById('comments').addEventListener('click', function(e){
+    var btn = e.target.closest('.toggle-comment');
+    if(!btn) return;
+    var more = btn.parentElement.querySelector('.more');
+    var isHidden = more.hasAttribute('hidden');
+    if(isHidden){
+      more.removeAttribute('hidden');
+      btn.textContent = '收起';
+      btn.setAttribute('aria-expanded','true');
+    }else{
+      more.setAttribute('hidden','');
+      btn.textContent = '展开全文';
+      btn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 标记已观看 */
+  var watchedBtn = document.getElementById('watchedBtn');
+  watchedBtn.addEventListener('click', function(){
+    var on = watchedBtn.classList.toggle('on');
+    watchedBtn.textContent = on ? '✓ 已标记观看' : '标记已观看';
+    showToast(on ? '已记录观看进度' : '已取消观看标记');
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'暗黑网在线看 · 剧集专题', url:window.location.href}).catch(function(){
+        showToast('分享已取消');
+      });
+    }else{
+      showToast('你可以直接复制地址栏链接分享给朋友');
+    }
+  });
+
+  applyFilter();
+  syncNav();
+})();
+</script>
+</body>
+</html>
